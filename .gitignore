@@ -1,0 +1,4 @@
+__pycache__/
+.stone-*
+STONE-ORDER.log
+STONE.md.lock
